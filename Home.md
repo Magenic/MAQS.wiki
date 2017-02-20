@@ -1,1 +1,8 @@
-Welcome to the MAQS wiki!
+#MAQS
+##MAQS Description
+#Table of Contents
+#Installation
+#Usage
+#Contributing
+#Credits
+#License
