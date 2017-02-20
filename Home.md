@@ -3,8 +3,7 @@
 # Table of contents
 1. [Introduction](#MAQS)
 2. [Installation](#Installation)
-    1. [Sub paragraph](#subparagraph1)
-3. [Usage](#paragraph2)
+3. [Usage](#Usage)
 4. [Documentation Library]()
     1. [Generic Waits]()
     2. [Waits] ()
