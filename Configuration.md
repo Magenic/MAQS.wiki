@@ -1,18 +1,18 @@
 #Index
 1. [Introduction](#Introduction)
 2. [Application Configuration](#Application Configuration)
-    1. [General Test Configurations]()
-        1.[Wait Time & Timeout]()
-        2.[Log Configuration]()
-    2. [Selenium Test Configuration]()
-        1. [Local Browser Settings]()
-        2. [WebDriver Hint Path]()
-        3. [Remote Browser Settings]()
-3. [Test Settings]()
-    1. [Major Differences]()
-    2. [Run Settings]()
-    3. [Test Settings]()
-4. [References]()
+    1.[General Test Configurations](##General Test Configurations)
+    2.[Wait Time & Timeout](###Wait Time & Timeout)
+    3.[Log Configuration](###Log Configuration)
+    4. [Selenium Test Configuration](##Selenium Test Configuration)
+        1. [Local Browser Settings](###Local Browser Settings )
+        2. [WebDriver Hint Path](###WebDriver Hint Path)
+        3. [Remote Browser Settings](###Remote Browser Settings)
+3. [Test Settings](#Test Settings)
+    1. [Major Differences](##Major Differences)
+    2. [Run Settings](##Run Settings Configurations)
+    3. [Test Settings](##Test Settings Configurations)
+
 
 #Introduction
 This document will cover the configurations that can be made to MAQS (Magenic Automation Quick-Start) tests.
