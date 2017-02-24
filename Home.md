@@ -5,12 +5,12 @@
 2. [Installation](#Installation)
 3. [Usage](#Usage)
 4. [Documentation Library]()
-    1. [Generic Waits]()
-    2. [Waits] ()
-    3. [Soft Assert] ()
-    4. [Action Builder] ()
-    5. [Element Handler] ()
-    6. [Configurations] ()
+    1. [Generic Waits](https://github.com/Magenic/MAQS/wiki/Generic-Waits)
+    2. [Waits] (https://github.com/Magenic/MAQS/wiki/Waits)
+    3. [Soft Assert] (https://github.com/Magenic/MAQS/wiki/Soft-Asserts)
+    4. [Action Builder] (https://github.com/Magenic/MAQS/wiki/Action-Builder)
+    5. [Element Handler] (https://github.com/Magenic/MAQS/wiki/Element-Handler)
+    6. [Configurations] (https://github.com/Magenic/MAQS/wiki/Configuration)
 5. [Contributing](#Contributing)
 6. [Credits](#Credits)
 7. [License](#License)
@@ -19,6 +19,8 @@
 #Installation
 Read our [installation guide]() for installing the MAQS Framework.
 #Usage
+MAQS is a test automation accelerator, meaning it is used to quickly create new auotmated tests. MAQS is a modular test automation framework which can be used as the base for your automation project or individual pieces can be used to enhance existing frameworks.​
+
 #Contributing
 #Credits
 #License
