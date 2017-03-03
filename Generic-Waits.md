@@ -99,7 +99,7 @@ private bool IsParamTestString(string testString)
 }
 
 // The IsParamTestString will always return false, as the method will always return false.  The generic wait will throw an exception if it times-out
-bool textResults = GenericWait.WaitFor\<string>(this.IsParamTestString, "Bad");
+bool textResults = GenericWait.WaitFor<string>(this.IsParamTestString, "Bad");
 ```
 ###Wait For a Method to Return Type, And Return That Type
 --------------
@@ -153,7 +153,7 @@ string textResults = GenericWait.WaitFor<string>(this.IsParamTest, TimeSpan.From
 ```csharp
 /// <typeparam name="T">The expected return type</typeparam>
 /// <typeparam name="U">Wait for argument type</typeparam>
-T WaitFor\<T, U>(Func<U, T> waitFor, U arg)
+T WaitFor<T, U>(Func<U, T> waitFor, U arg)
 ```
 Waits for the passed in method to return true, or for the method to time out.  If the method times out, throw an exception.  The wait will return the type passed in.
 ####Examples
