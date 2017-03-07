@@ -1,6 +1,6 @@
 #Getting Started
 #Installation
-The first step is to install MAQS.  Checkout the [MAQS Installation](Installation.MD) guide.  
+The first step is to install MAQS.  Checkout the [MAQS Installation](https://github.com/Magenic/MAQS/wiki/Installation) guide.  
   
 Optional installs are NUnit and StyleCop.
 
