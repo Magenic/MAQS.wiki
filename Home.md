@@ -1,8 +1,8 @@
 #MAQS
 ##MAQS Description
 # Table of contents
-1. [Introduction](#MAQS)
-2. [Installation](#Installation)
+1. [Introduction](#maqs)
+2. [Installation](#installation)
 3. Documentation Library
     1. [Generic Waits](https://github.com/Magenic/MAQS/wiki/Generic-Waits)
     2. [Waits] (https://github.com/Magenic/MAQS/wiki/Waits)
@@ -10,9 +10,9 @@
     4. [Action Builder] (https://github.com/Magenic/MAQS/wiki/Action-Builder)
     5. [Element Handler] (https://github.com/Magenic/MAQS/wiki/Element-Handler)
     6. [Configurations] (https://github.com/Magenic/MAQS/wiki/Configuration)
-4. [Contributing](#Contributing)
-5. [Credits](#Credits)
-6. [License](#License)
+4. [Contributing](#contributing)
+5. [Credits](#credits)
+6. [License](#license)
 
 
 #Installation
