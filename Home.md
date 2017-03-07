@@ -3,17 +3,16 @@
 # Table of contents
 1. [Introduction](#MAQS)
 2. [Installation](#Installation)
-3. [Usage](#Usage)
-4. [Documentation Library]()
+3. Documentation Library
     1. [Generic Waits](https://github.com/Magenic/MAQS/wiki/Generic-Waits)
     2. [Waits] (https://github.com/Magenic/MAQS/wiki/Waits)
     3. [Soft Assert] (https://github.com/Magenic/MAQS/wiki/Soft-Asserts)
     4. [Action Builder] (https://github.com/Magenic/MAQS/wiki/Action-Builder)
     5. [Element Handler] (https://github.com/Magenic/MAQS/wiki/Element-Handler)
     6. [Configurations] (https://github.com/Magenic/MAQS/wiki/Configuration)
-5. [Contributing](#Contributing)
-6. [Credits](#Credits)
-7. [License](#License)
+4. [Contributing](#Contributing)
+5. [Credits](#Credits)
+6. [License](#License)
 
 
 #Installation
