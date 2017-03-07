@@ -1,9 +1,9 @@
 #Index
 1. [Introduction](#Introduction)
 2. [Application Configuration](#Application Configuration)
-    1.[General Test Configurations](##General Test Configurations)
-    2.[Wait Time & Timeout](###Wait Time & Timeout)
-    3.[Log Configuration](###Log Configuration)
+    1. [General Test Configurations](##General Test Configurations)
+    2. [Wait Time & Timeout](###Wait Time & Timeout)
+    3. [Log Configuration](###Log Configuration)
     4. [Selenium Test Configuration](##Selenium Test Configuration)
         1. [Local Browser Settings](###Local Browser Settings )
         2. [WebDriver Hint Path](###WebDriver Hint Path)
