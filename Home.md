@@ -1,5 +1,5 @@
-#MAQS
-##MAQS Description
+# MAQS
+## MAQS Description
 # Table of contents
 1. [Introduction](#maqs)
 2. [Installation](#installation)
@@ -15,14 +15,14 @@
 6. [License](#license)
 
 
-#Installation
+# Installation
 Read our [installation guide]() for installing the MAQS Framework.
-#Usage
+# Usage
 MAQS is a test automation accelerator, meaning it is used to quickly create new auotmated tests. MAQS is a modular test automation framework which can be used as the base for your automation project or individual pieces can be used to enhance existing frameworks.​
 
-#Contributing
-#Credits
-#License
+# Contributing
+# Credits
+# License
 The MIT License (MIT)
 Copyright (c) 2017 Magenic
 
