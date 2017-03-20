@@ -1,27 +1,27 @@
-#Action Builder
+# Action Builder
 The action builder class contains many advanced methods using interactions with selenium actions class.  This includes actions that need to be preformed synchronously.
 
-##Hover Over an Element
+## Hover Over an Element
 Hovers the mouse over an element.
 
-###Written as
+### Written as
 ```csharp
 void HoverOver(By bySelector)
 ```
-###Examples
+### Examples
 ```csharp
 private static By javascriptAlertButton = By.CssSelector(".javaScriptAlertButton");
 
 this.webDriver.HoverOver(javascriptAlertButton);
 ```
-##Press Modifier Keys
+## Press Modifier Keys
 Press modifier keys synchronously.  Each key will be pressed at the same time.  The Keys class is used to quickly write keys.
 
-###Written as
+### Written as
 ```csharp
 void PressModifierKey(string Keys)
 ```
-###Examples
+### Examples
 ```csharp
 // Presses the arrow down, backspace, control, and divide keys all at once
 this.webDriver.PressModifierKey(Keys.ArrowDown + Keys.Backspace + Keys.Control + Keys.Divide);
@@ -31,13 +31,13 @@ this.webDriver.PressModifierKey(Keys.ArrowDown + Keys.Backspace + Keys.Control +
 this.webDriver.PressModifierKey(Key.ArrowDown);
 ```
 
-##Slide Element by X offset
+## Slide Element by X offset
 Drags and drops an element by an X pixel offset.
-###Written as
+### Written as
 ```csharp
 void SlideElement(By bySelector, int pixelsOffset)
 ```
-###Examples
+### Examples
 ```csharp
 // Drags an element left 20 pixels and drops it
 this.webDriver.SlideElement(element, -20);
@@ -47,14 +47,14 @@ this.webDriver.SlideElement(element, -20);
 this.webDriver.SlideElement(element, 20)
 ```
 
-##Right Click an Element
+## Right Click an Element
 Locates an element, and right clicks it.
 
-###Written as
+### Written as
 ```csharp
 // Drags an element left 20 pixels and drops it
 this.webDriver.RightClick(By bySelector);
-```###Example
+```### Example
 ```csharp
 private static By titleImage = By.CssSelector(".title>img");
 
