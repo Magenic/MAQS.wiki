@@ -54,8 +54,7 @@ Locates an element, and right clicks it.
 ```csharp
 // Drags an element left 20 pixels and drops it
 this.webDriver.RightClick(By bySelector);
-### Example
-```csharp
+
 private static By titleImage = By.CssSelector(".title>img");
 
 // Right clicks the title image
