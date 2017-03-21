@@ -26,7 +26,7 @@ In applications a checkbox will either be checked or unchecked.  Stating "click 
 
 ## Click Button and Wait For Button Disappear
 Clicks an element. If the bool argument is true, it will wait until the button disappears after clicking it, else it will immediately return.  If it waits for the button to disappear, it will throw an exception if it does not.  If it does not wait for the button to disappear, it will continue.
-###Written as
+### Written as
 ```csharp
 ClickButton(By bySelector, bool waitForButton);
 ```
@@ -40,7 +40,7 @@ this.webDriver.ClickButton(By.TagName("button"), true);
 
 ## Click Element With JavaScript
 Clicks an element using JavaScript's [click][1] method where using the normal Selenium Click method may not work correctly, such as hidden or hover triggered elements.
-###Written as
+### Written as
 ```csharp
 ClickElementByJavaScript(By bySelector);
 ```
@@ -75,7 +75,7 @@ string computerOptions =  this.WebDriver.CreateCommaDelimitedString(computerPart
 ```
 ## Scroll By X and Y
 Executes horizontal and vertical scrolling using the JavaScript [scroll][3] method based on the x and y arguments.
-###Written as
+### Written as
 ```csharp
 ExecuteScrolling(int xCoordinates, int yCoordinates);
 ```
