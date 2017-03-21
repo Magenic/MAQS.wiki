@@ -6,6 +6,7 @@ MSDN subscription
 # Installing MAQS
 ## MAQS Visual Studio Extension
 The MAQS Visual Studio Extension contains a collection of templates for NUnit, VSTest, Test Classes, and Page Models.
+It can be downloaded from the [Microsoft Marketplace](https://marketplace.visualstudio.com/items?itemName=vs-publisher-1465771.MAQSOpenFramework)
 
 ## MAQS NuGet Package
 In the package manage console write:
