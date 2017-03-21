@@ -1,9 +1,9 @@
-#Getting Started
+# Getting Started
 ## Requirements
 Visual Studio Professional (or Enterprise) 2015 or above.
 MSDN subscription
 
-#Installing MAQS
+# Installing MAQS
 ## MAQS Visual Studio Extension
 The MAQS Visual Studio Extension contains a collection of templates for NUnit, VSTest, Test Classes, and Page Models.
 
@@ -42,10 +42,10 @@ StyleCop is advised to keep code consistent between multiple contributors, any b
 Templates for NUnit tests are included with MAQS, but the NUnit 3 Test Adapter extension is required to be installed before NUnit tests can be run.
 
 1. Open Extensions and Updates under Tools in the toolbar.  
-![Extensions and Updates](ReadMeScreenshots/NUnitSetup1.PNG)  
+![Extensions and Updates](https://github.com/Magenic/MAQS/blob/master/OutwardDocumentation/Documentation/ReadMeScreenshots/NUnitSetup1.png)  
 
 2. Search NUnit in Online  
-![Download NUnit](ReadMeScreenshots/NUnitSetup2.PNG)  
+![Download NUnit](https://github.com/Magenic/MAQS/blob/master/OutwardDocumentation/Documentation/ReadMeScreenshots/NUnitSetup2.png)  
 3. Download NUnit 3 Test Adapter
 
 ## Building Your First Project
