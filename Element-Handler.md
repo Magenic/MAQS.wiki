@@ -3,7 +3,7 @@ This class provides additional helper methods on top of Selenium's base interact
 
 ## Check a Checkbox
 Checks or unchecks an element. It will check the element if the bool argument is true. It will uncheck the element if the bool argument is false.  If the box is already in state the action wants it to be in upon completing that action, then the action will not do any checking or unchecking.
-###Written as
+### Written as
 ```csharp
 CheckCheckBox(By bySelector, bool checkBoxState);
 ```
