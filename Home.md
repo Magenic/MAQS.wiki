@@ -16,7 +16,7 @@
 
 
 # Installation
-Read our [installation guide]() for installing the MAQS Framework.
+Read our [installation guide](https://github.com/Magenic/MAQS/wiki/Installation) for installing the MAQS Framework.
 # Usage
 MAQS is a test automation accelerator, meaning it is used to quickly create new auotmated tests. MAQS is a modular test automation framework which can be used as the base for your automation project or individual pieces can be used to enhance existing frameworks.​
 
