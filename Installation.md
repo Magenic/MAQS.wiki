@@ -4,7 +4,13 @@ Visual Studio Professional (or Enterprise) 2015 or above.
 MSDN subscription
 
 # Installing MAQS
-## MAQS Visual Studio Extension
+## From Visual Studio
+1. Open Visual Studio and open "Extensions and Updates"  
+![Extensions and updates](https://github.com/Magenic/MAQS/blob/master/OutwardDocumentation/Documentation/ReadMeScreenshots/ExtensionsAndUpdates.PNG)
+2. Find and download MAQS  
+![From store](https://github.com/Magenic/MAQS/blob/master/OutwardDocumentation/Documentation/ReadMeScreenshots/FromStore.PNG)
+
+## From The Visual Studio Marketplace
 The MAQS Visual Studio Extension contains a collection of templates for NUnit, VSTest, Test Classes, and Page Models.
 It can be downloaded from the [Microsoft Marketplace](https://marketplace.visualstudio.com/items?itemName=vs-publisher-1465771.MAQSOpenFramework)
 
@@ -19,25 +25,6 @@ Or install with the NuGet package manager:
 ```
 NuGet
 ```
-
-## Adding StyleCop to Visual Studio
-StyleCop is advised to keep code consistent between multiple contributors, any branches will fail to merge if StyleCop throws an error on the gated build.
-
-1. Open Package Manager Console (PMC) and check that Package Source drop down is set to All.
-   PMC can be found at Tools > NuGet Package Manager > Package Manager Console
-   the PMC window looks like a terminal window inside Visual Studio
-2. Open a Solution file (.sln) from your Source Control Explorer
-   A Solution Explorer window should open as well.
-3. In the terminal like PMC window you should see PM>
-   type
-   ```
-   install-package stylecop.msbuild
-   ```
-   and press Enter Key
-4. PMC will post success or failure post install.
-5. Common reason of a fail is likely due to zero solutions (.sln) being open.
-   Avoid using -Version flag in PMC for stylecop
-  (https://www.nuget.org/packages/StyleCop/) (https://github.com/StyleCop/StyleCop)
 
 ## Adding NUnit Extension
 Templates for NUnit tests are included with MAQS, but the NUnit 3 Test Adapter extension is required to be installed before NUnit tests can be run.
