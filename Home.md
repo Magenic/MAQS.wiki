@@ -2,7 +2,7 @@
 ## MAQS Description
 # Table of contents
 1. [Introduction](#maqs)
-2. [Installation](#installation)
+2. [Installation](https://github.com/Magenic/MAQS/wiki/Installation)
 3. Documentation Library
     1. [Generic Waits](https://github.com/Magenic/MAQS/wiki/Generic-Waits)
     2. [Waits](https://github.com/Magenic/MAQS/wiki/Waits)
