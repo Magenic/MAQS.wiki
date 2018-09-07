@@ -1,5 +1,5 @@
 # [MAQS Documentation](https://magenic.github.io/MAQS/#/)
 * [4.0.5](https://magenic.github.io/MAQS/#/MAQS_4.0.5/Introduction)
 * [4.0.6](https://magenic.github.io/MAQS/#/MAQS_4.0.6/Introduction)
-* [5.1.0](https://magenic.github.io/MAQS/#/MAQS_5.1.0/Introduction)
 * [5.0.0](https://magenic.github.io/MAQS/#/MAQS_5.0.0/Introduction)
+* [5.1.0](https://magenic.github.io/MAQS/#/MAQS_5.1.0/Introduction)
